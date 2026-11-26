@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dior handbag
+* source:	https://sketchfab.com/3d-models/dior-handbag-324bc48da39c4d15b3414f4519db613a
+* author:	freakering (https://sketchfab.com/francescoriccardi)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dior handbag" (https://sketchfab.com/3d-models/dior-handbag-324bc48da39c4d15b3414f4519db613a) by freakering (https://sketchfab.com/francescoriccardi) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

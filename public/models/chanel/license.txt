@@ -1,0 +1,11 @@
+Model Information:
+* title:	Handbag Chanel
+* source:	https://sketchfab.com/3d-models/handbag-chanel-bc418993f71e4207957e1f31d6fd3aeb
+* author:	acaudy (https://sketchfab.com/acaudy)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Handbag Chanel" (https://sketchfab.com/3d-models/handbag-chanel-bc418993f71e4207957e1f31d6fd3aeb) by acaudy (https://sketchfab.com/acaudy) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
